@@ -1,0 +1,102 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;/*calcula a distancia  */
+    font-family: Arial, Helvetica, sans-serif;
+  
+}
+body {
+    background: url("https://loremflickr.com/1600/900/nature,landscape" );
+    background-size: cover;/*  */
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.caixa-maior {
+    background-color: rgba(0, 0, 0, 0.404);
+    width: 450px;
+    padding: 20px;
+    border-radius: 20px;
+}
+.input-cidade {
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 20px;
+    background-color:#7c7c7ca3;
+    color: #fff;
+    font-size: 20px;
+    width: calc(100%-100px);
+}
+.botao {
+    padding: 10px;
+    border: none;
+    background-color:#d9d2d22b ;
+    border-radius: 50%;
+    color: #fff;
+    margin-left: 8px;
+    float: right;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.img-botao:hover {
+background-color:#7c7c7c ;
+transform: scale(1.2);
+border-radius:50%;
+}
+.cidade {
+font-size: 28px;
+}
+.temp {
+font-size: 30px;
+color: #fff;
+margin-top: 10px;
+}
+.umidade {
+color: #fff;
+}
+
+.botao-ia{
+border-radius: 10px;
+width: 100%;
+margin-top: 20px;
+padding: 12px 20px;
+font-size: 16px;
+color: #fff;
+background-color: rgba(0, 0, 128, 0.529);
+border: none;
+cursor: pointer;
+}
+.botao-ia:hover {
+    background-color: rgb(75, 75, 138);
+
+}
+.botao-ia:active{
+    transform: scale(0.98);
+    opacity: 0.5;
+}
+.resposta-ia{
+   
+color: #fff;
+margin-top: 15px;
+font-size: 14px;
+line-height: 1.5;
+border-radius:20px;
+}
+.caixa-media{
+    margin-top: 30px;
+}
+.icon {
+    
+}
+
+
